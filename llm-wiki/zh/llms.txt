@@ -1,0 +1,43 @@
+# llm-wiki 中文版
+
+English version: ../llms.txt
+
+Purpose: 一个面向 LLM agent 架构的紧凑知识库，同时写给人和语言模型。
+
+Style: "Karpathy Mode" 在这里表示第一性原理、面向代码、关注取舍的技术笔记。不要模仿某个具体人物的文风；优先构建清晰心智模型和可实现的小系统。
+
+Canonical entrypoint: ./README.md
+
+Seed source:
+- ./agents/build-your-own-agent.md
+- ./_sources/build-your-own-agent.md
+- ./_sources/raw/build-your-own-agent.md
+
+Core pages:
+- ./agents/decision-space.md
+- ./agents/reasoning-harness.md
+- ./agents/safety-posture.md
+- ./agents/context-management.md
+- ./agents/extensibility.md
+- ./agents/subagents.md
+- ./agents/session-persistence.md
+- ./agents/meta-patterns.md
+
+Maintenance pages:
+- ./_meta/karpathy-mode.md
+- ./_meta/contribution-guide.md
+- ./_templates/concept.md
+- ./_templates/decision.md
+
+Reading order:
+1. README.md
+2. agents/build-your-own-agent.md
+3. agents/decision-space.md
+4. agents/reasoning-harness.md
+5. agents/safety-posture.md
+6. agents/context-management.md
+7. agents/extensibility.md
+8. agents/subagents.md
+9. agents/session-persistence.md
+10. agents/meta-patterns.md
+

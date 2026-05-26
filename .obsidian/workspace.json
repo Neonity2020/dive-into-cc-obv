@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "5474820069bb5e0f",
+    "type": "split",
+    "children": [
+      {
+        "id": "e0cc8e4778665095",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ecd001ae3077fdb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "llm-wiki/zh/agents/subagents.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "subagents"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "28b776afeb44077f",
+    "type": "split",
+    "children": [
+      {
+        "id": "c15fde26051d06fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f24683b33f3c762",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "4789d806d6ba709d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "8ad0a384b3498a87",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b618f0838b558f9e",
+    "type": "split",
+    "children": [
+      {
+        "id": "0764f4355eda3561",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "af915049ae432ab6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "llm-wiki/zh/agents/subagents.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "subagents 的反向链接列表"
+            }
+          },
+          {
+            "id": "53c0721628823671",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "llm-wiki/zh/agents/subagents.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "subagents 的出链列表"
+            }
+          },
+          {
+            "id": "124d4c397aa3c981",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "d966499d060a45fd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "b24a8502abb80a25",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "llm-wiki/zh/agents/subagents.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "subagents 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "5ecd001ae3077fdb",
+  "lastOpenFiles": [
+    "llm-wiki/zh/agents/build-your-own-agent.md",
+    "llm-wiki/zh/agents/decision-space.md",
+    "llm-wiki/zh/agents/reasoning-harness.md",
+    "llm-wiki/agents/build-your-own-agent.md",
+    "llm-wiki/zh/README.md",
+    "llm-wiki/agents/decision-space.md",
+    "llm-wiki/zh/resources/builder-links.md",
+    "llm-wiki/zh/resources",
+    "llm-wiki/zh/agents/meta-patterns.md",
+    "llm-wiki/zh/agents/session-persistence.md",
+    "llm-wiki/zh/agents/subagents.md",
+    "llm-wiki/zh/agents/extensibility.md",
+    "llm-wiki/zh/agents/context-management.md",
+    "llm-wiki/zh/agents/safety-posture.md",
+    "llm-wiki/zh/agents",
+    "llm-wiki/zh/_sources/raw/build-your-own-agent.md",
+    "llm-wiki/zh/_sources/raw",
+    "llm-wiki/zh/_sources/build-your-own-agent.md",
+    "llm-wiki/zh/_sources/README.md",
+    "llm-wiki/zh/_sources",
+    "llm-wiki/zh/_templates/decision.md",
+    "llm-wiki/zh/_templates/concept.md",
+    "llm-wiki/zh/_templates",
+    "llm-wiki/zh/_meta/contribution-guide.md",
+    "llm-wiki/zh/_meta/karpathy-mode.md",
+    "llm-wiki/zh/_meta",
+    "llm-wiki/zh/llms.txt",
+    "llm-wiki/zh",
+    "README.md",
+    "llm-wiki/_sources/build-your-own-agent.md",
+    "llm-wiki/_sources/raw/build-your-own-agent.md",
+    "llm-wiki/agents/context-management.md",
+    "llm-wiki/README.md"
+  ]
+}
